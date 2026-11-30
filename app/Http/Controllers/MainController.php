@@ -36,4 +36,14 @@ class MainController extends Controller
         );
 
     }
+
+    public function greetClient($name){
+        
+		return response()->json(
+			[
+				'message' => 'Ola, ' . ucfirst($name) . '! Seja bem-vindo a nossa API laravel'
+			]
+		);
+
+    }
 }
