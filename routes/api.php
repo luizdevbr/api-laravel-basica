@@ -10,3 +10,5 @@ Route::get('/status', function () {
 Route::get('/welcome', [MainController::class, 'welcome']);
 Route::get('/time', [MainController::class, 'currentTime']);
 Route::get('/date', [MainController::class, 'currentDate']);
+
+Route::get('/greet/{name}', [MainController::class, 'greetClient']);
