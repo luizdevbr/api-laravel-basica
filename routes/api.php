@@ -12,3 +12,4 @@ Route::get('/time', [MainController::class, 'currentTime']);
 Route::get('/date', [MainController::class, 'currentDate']);
 
 Route::get('/greet/{name}', [MainController::class, 'greetClient']);
+Route::post('/sum', [MainController::class, 'sum']);
